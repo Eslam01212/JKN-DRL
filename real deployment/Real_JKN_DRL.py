@@ -15,7 +15,7 @@ from rclpy.qos import qos_profile_sensor_data
 GOAL = (9.0, 9.0)
 MODEL = "JKN.zip"
 H, W = 120, 160
-V_MAX, W_MAX = 0.8, 1.8
+V_MAX, W_MAX = 0.2, 1.8
 SAFE = 0.30
 FRAME_STEP = 0.5
 FRAME_MAX_TURN = math.radians(20)
