@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<robot name="ugv_rover">
+
+  <!-- ==== Base (cylinder: radius 0.15, height 0.10 along Z) ==== -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="10.0"/>
+      <inertia ixx="0.129333" ixy="0" ixz="0" iyy="0.129333" iyz="0" izz="0.242000"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.15" length="0.10"/>
+      </geometry>
+      <material name="green">
+        <color rgba="0 1 0 1"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.15" length="0.10"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Helper: a wheel is a cylinder whose axis is along Y.
+       Rotate the cylinder -90° about X so its axle is Y. Dimensions: r=0.08, length=0.05 -->
+  <link name="left_front_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.002" iyz="0" izz="0.001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.08" length="0.05"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.08" length="0.05"/></geometry>
+    </collision>
+  </link>
+
+  <joint name="left_front_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child  link="left_front_wheel"/>
+    <!-- Same placement as your SDF: x=0, y=+0.18, z=0 -->
+    <origin xyz="0 0.18 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="right_front_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.002" iyz="0" izz="0.001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.08" length="0.05"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.08" length="0.05"/></geometry>
+    </collision>
+  </link>
+
+  <joint name="right_front_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child  link="right_front_wheel"/>
+    <!-- Same placement as your SDF: x=0, y=-0.18, z=0 -->
+    <origin xyz="0 -0.18 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+</robot>
