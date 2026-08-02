@@ -13,11 +13,11 @@ import nets_student2, nets_teacher
 
 # ---------------- edit only these paths ----------------
 TEACHER_MODEL      = "../supervised/models/PPO_teacher_best.zip"
-TEACHER_CORR_MODEL = "../rldg/models/PPO_teacher_best.zip"
+TEACHER_CORR_MODEL = "../rlkn/models/PPO_teacher_best.zip"
 PPO_MODEL     = "../student_only/PPO_student_only/PPO_student_best.zip"
 JKN_MODEL     = "../supervised/models/PPO_student_best.zip"
 STUDENT_CKPT  = "../supervised/student_fusion.pt"   # required by JKN StudentExtractor
-RLDG_MODEL    = "../rldg/bc_action_student.pt"       # action-BC student
+RLKN_MODEL    = "../rlkn/bc_action_student.pt"       # action-BC student
 TREE_MODEL    = "../tree/msviper_tree.pkl"           # MSVIPER decision tree
 
 # Run these after all learned/tree models finish.
@@ -39,7 +39,7 @@ MODELS = [
     ("teacher_corr", TEACHER_CORR_MODEL),
     ("ppo",          PPO_MODEL),
     ("JKN",     JKN_MODEL),
-    ("RLDG",    RLDG_MODEL),
+    ("RLKN",    RLKN_MODEL),
     ("MSVIPER", TREE_MODEL),
 ]
 
@@ -180,7 +180,7 @@ def load_model(name, path, env):
         raise FileNotFoundError(f"Missing {name} model: {path}")
 
     n = name.lower()
-    if n == "rldg":
+    if n == "rlkn":
         return TorchActionPolicy(path)
     if n in ["msviper", "tree"]:
         return TreeActionPolicy(path)
