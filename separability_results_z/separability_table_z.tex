@@ -1,0 +1,14 @@
+\begin{table*}[htbp]
+\centering
+\caption{Class separability metrics for real teacher reference data using fused z features. Bhattacharyya distance is decomposed into mean-separation and covariance-shape terms.}
+\label{tab:ref_separability_z}
+\begin{tabular}{lcccccccc}
+\toprule
+Model & Fisher & Mahalanobis & Bhatt. Mean & Bhatt. Cov. & Eff. Rank & LDA Acc. & LDA AUC & PCA3Acc \\
+\midrule
+PPO-T* & 4794.472 & 3.528 & 1.556 & 69.286 & 1.00 & 0.931 ± 0.002 & 0.980 ± 0.001 & 0.909 ± 0.001 \\
+PPO-S & 1257.338 & 2.123 & 0.564 & 60.289 & 1.00 & 0.861 ± 0.002 & 0.931 ± 0.001 & 0.832 ± 0.002 \\
+JKN-DRL & 4773.081 & 3.038 & 1.154 & 34.897 & 1.00 & 0.906 ± 0.001 & 0.963 ± 0.002 & 0.884 ± 0.002 \\
+\bottomrule
+\end{tabular}
+\end{table*}

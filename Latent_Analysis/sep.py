@@ -16,7 +16,7 @@ Default comparison:
   class 1 = hills reference file
 
 Example:
-  python separability_ref_npz_z_main.py \
+  python sep.py \
       --open teacher_ref_data/ref_open.npz \
       --hills teacher_ref_data/ref_hills.npz \
       --out-dir separability_results_z \
