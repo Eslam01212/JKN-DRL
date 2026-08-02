@@ -62,11 +62,6 @@ The policy outputs two normalized actions:
 [linear action, angular action]
 ```
 
-In simulation:
-
-- linear velocity: `0.0` to `0.2 m/s`;
-- angular velocity: `-1.8` to `+1.8 rad/s`.
-
 ---
 
 ## Repository structure
@@ -300,7 +295,7 @@ The terrain models are stored in:
 ugv_gazebo/models/harsh/
 ugv_gazebo/models/harsh_mid/
 ugv_gazebo/models/harsh_thin/
-ugv_gazebo/models/harsh_pump/
+ugv_gazebo/models/harsh_uneven/
 ```
 
 When changing the Gazebo terrain, also update the collision-mesh path in `env_teacher.py` so that goal sampling uses the matching terrain mesh.
@@ -717,8 +712,8 @@ The node should publish zero velocity after goal completion, unsafe proximity, e
 | Control period | `0.10 s` |
 | Depth tensor | `(1, 120, 160)` |
 | LiDAR beams | `180` |
-| Wheel radius | `0.025 m` |
-| Wheel separation | `0.175 m` |
+| Wheel radius | `0.04 m` |
+| Wheel separation | `0.22 m` |
 | Progress coefficient `αp` | `10.0` |
 | Inclination coefficient `αi` | `0.10` |
 | Heading coefficient `αh` | `0.10` |
