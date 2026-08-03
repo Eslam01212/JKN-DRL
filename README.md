@@ -596,7 +596,7 @@ separability_results_z/fig_pca.png
 separability_results_z/fig_sil.png
 separability_results_z/fig_tse.png
 ```
-![Simulation result](separability_results_z/fig_lda.png)
+![Simulation result](Latent_Analysis/separability_results_z/fig_lda.png)
 
 ### Collect new latent data
 
