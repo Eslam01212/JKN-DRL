@@ -1,9 +1,5 @@
 
 
-https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
-
-
-
 # JKN-DRL: Learning to See Through Sensor Degradation for Autonomous Navigation
 
 > ROS 2, Gazebo, simulation, ablation, latent-analysis, and real-robot code for **Joint Knowledge Distillation-based Deep Reinforcement Learning (JKN-DRL)**.
@@ -16,6 +12,8 @@ https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
 ## Anonymous-review note
 
 The manuscript PDF, author names, affiliations, and identifying information are intentionally omitted during anonymous review.
+
+https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
 
 ## Contents
 
