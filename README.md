@@ -13,8 +13,6 @@
 
 The manuscript PDF, author names, affiliations, and identifying information are intentionally omitted during anonymous review.
 
-https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
-
 ## Contents
 
 - [Project summary](#project-summary)
@@ -33,6 +31,7 @@ https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
 - [Troubleshooting](#troubleshooting)
 
 ---
+https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
 
 ## Project summary
 
