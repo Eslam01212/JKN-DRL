@@ -31,7 +31,8 @@ The manuscript PDF, author names, affiliations, and identifying information are 
 - [Troubleshooting](#troubleshooting)
 
 ---
-https://github.com/user-attachments/assets/c087b266-1bff-43db-bb2d-aeb47e054597
+
+https://github.com/user-attachments/assets/97ccf5dd-4739-43ce-8ac8-1252f287eacd
 
 ## Project summary
 
