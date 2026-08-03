@@ -596,7 +596,10 @@ separability_results_z/fig_pca.png
 separability_results_z/fig_sil.png
 separability_results_z/fig_tse.png
 ```
-![Simulation result](Latent_Analysis/separability_results_z/fig_lda.png)
+![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_lda.png)
+![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_pca.png)
+![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_sil.png)
+![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_tse.png)
 
 ### Collect new latent data
 
