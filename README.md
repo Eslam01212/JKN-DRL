@@ -9,6 +9,8 @@
 [![Python](https://img.shields.io/badge/Python-3.10-blue)](https://www.python.org/)
 [![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-2.7.0-green)](https://stable-baselines3.readthedocs.io/)
 
+https://github.com/user-attachments/assets/e07e17a3-d459-4026-8b14-e4b4191ca057
+
 ## Anonymous-review note
 
 The manuscript PDF, author names, affiliations, and identifying information are intentionally omitted during anonymous review.
@@ -31,8 +33,6 @@ The manuscript PDF, author names, affiliations, and identifying information are 
 - [Troubleshooting](#troubleshooting)
 
 ---
-
-https://github.com/user-attachments/assets/97ccf5dd-4739-43ce-8ac8-1252f287eacd
 
 ## Project summary
 
