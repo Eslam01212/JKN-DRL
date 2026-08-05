@@ -9,7 +9,10 @@
 [![Python](https://img.shields.io/badge/Python-3.10-blue)](https://www.python.org/)
 [![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-2.7.0-green)](https://stable-baselines3.readthedocs.io/)
 
-https://github.com/user-attachments/assets/e07e17a3-d459-4026-8b14-e4b4191ca057
+
+
+https://github.com/user-attachments/assets/8a90dd50-a66a-4cf1-b1f8-3b75ec2e9852
+
 
 ## Anonymous-review note
 
