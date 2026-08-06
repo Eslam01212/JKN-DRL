@@ -14,8 +14,6 @@
 
 The manuscript PDF, author names, affiliations, and identifying information are intentionally omitted during anonymous review.
 
-https://github.com/user-attachments/assets/8a90dd50-a66a-4cf1-b1f8-3b75ec2e9852
-
 ## Contents
 
 - [Project summary](#project-summary)
@@ -36,6 +34,7 @@ https://github.com/user-attachments/assets/8a90dd50-a66a-4cf1-b1f8-3b75ec2e9852
 ---
 
 ## Project summary
+https://github.com/user-attachments/assets/8a90dd50-a66a-4cf1-b1f8-3b75ec2e9852
 
 Autonomous navigation becomes difficult when depth, LiDAR, or proprioceptive measurements are noisy, incomplete, blurred, shifted, or corrupted by lighting and environmental effects.
 
