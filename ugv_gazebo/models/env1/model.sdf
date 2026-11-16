@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env1">
+    <static>true</static>
+
+    <link name="left">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>0 8 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <link name="right">
+      <!-- centerat z = 0.5 so height = 1.0 -->
+      <pose>0 -8 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <link name="top">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>8 0 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <link name="buttom">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>-8 0 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>4 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+  </model>
+</sdf>

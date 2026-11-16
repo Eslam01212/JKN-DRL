@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env2">
+    <static>true</static>
+
+    <link name="lefttop1">
+      <pose>6.25 5 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="lefttop2">
+      <pose>5 6.25 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="righttop1">
+      <pose>-6.25 5 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="righttop2">
+      <pose>-5 6.25 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="leftbottom1">
+      <pose>6.25 -5 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="leftbottom2">
+      <pose>5 -6.25 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="rightbottom1">
+      <pose>-6.25 -5 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+    <link name="rightbottom2">
+      <pose>-5 -6.25 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+  </model>
+</sdf>

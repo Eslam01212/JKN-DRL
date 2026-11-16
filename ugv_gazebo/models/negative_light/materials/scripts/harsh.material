@@ -1,0 +1,50 @@
+material Harsh/Grass
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.8 0.8 0.8 1
+      diffuse 0.9 0.9 0.9 1
+      texture_unit
+      {
+        texture grass.png
+        tex_address_mode wrap
+      }
+    }
+  }
+}
+
+material Harsh/Soil
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.75 0.75 0.75 1
+      diffuse 0.9 0.9 0.9 1
+      texture_unit
+      {
+        texture soil.png
+        tex_address_mode wrap
+      }
+    }
+  }
+}
+
+material Harsh/SoilDark
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.55 0.55 0.55 1
+      diffuse 0.7 0.7 0.7 1
+      texture_unit
+      {
+        texture soil_dark.png
+        tex_address_mode wrap
+      }
+    }
+  }
+}

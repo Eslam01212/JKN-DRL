@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env4">
+    <static>true</static>
+
+    <!-- Four trapezoid-shaped obstacle groups placed 2 m away from the origin
+         and oriented to face the robot assumed at (0,0). -->
+
+    <!-- +X side (east) -> face toward -X -->
+    <model name="trap_east">
+      <static>true</static>
+      <pose>3 0 0 0 0 1.57079632679</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-0.8 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>0.8 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- -X side (west) -> face toward +X -->
+    <model name="trap_west">
+      <static>true</static>
+      <pose>-3 0 0 0 0 -1.57079632679</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-0.8 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>0.8 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- +Y side (north) -> face toward -Y -->
+    <model name="trap_north">
+      <static>true</static>
+      <pose>0 3 0 0 0 3.14159265359</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-0.8 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>0.8 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- -Y side (south) -> face toward +Y -->
+    <model name="trap_south">
+      <static>true</static>
+      <pose>0 -3 0 0 0 0</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-0.8 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>0.8 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+  </model>
+</sdf>

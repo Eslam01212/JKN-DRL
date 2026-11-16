@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="fortress_heightmap">
+    <static>true</static>
+
+    <link name="terrain_link">
+
+      <!-- Very light collision heightmap for faster physics -->
+      <collision name="terrain_collision">
+        <geometry>
+          <heightmap>
+            <uri>model://fortress_heightmap/materials/textures/fortress_heightmap_collision_65.png</uri>
+            <size>20 20 3</size>
+            <pos>0 0 -1.5</pos>
+            <use_terrain_paging>false</use_terrain_paging>
+          </heightmap>
+        </geometry>
+
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>100000</kp>
+              <kd>1</kd>
+              <max_vel>0.2</max_vel>
+              <min_depth>0.002</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <!-- Medium visual heightmap -->
+      <visual name="terrain_visual">
+        <cast_shadows>false</cast_shadows>
+
+        <geometry>
+          <heightmap>
+            <uri>model://fortress_heightmap/materials/textures/fortress_heightmap_visual_257.png</uri>
+            <size>20 20 3</size>
+            <pos>0 0 -1.5</pos>
+            <use_terrain_paging>false</use_terrain_paging>
+
+            <texture>
+              <diffuse>model://fortress_heightmap/materials/textures/dirt_diffusespecular.png</diffuse>
+              <normal>model://fortress_heightmap/materials/textures/flat_normal.png</normal>
+              <size>4</size>
+            </texture>
+
+            <texture>
+              <diffuse>model://fortress_heightmap/materials/textures/grass_diffusespecular.png</diffuse>
+              <normal>model://fortress_heightmap/materials/textures/flat_normal.png</normal>
+              <size>4</size>
+            </texture>
+
+            <texture>
+              <diffuse>model://fortress_heightmap/materials/textures/fungus_diffusespecular.png</diffuse>
+              <normal>model://fortress_heightmap/materials/textures/flat_normal.png</normal>
+              <size>4</size>
+            </texture>
+
+            <blend>
+              <min_height>-0.8</min_height>
+              <fade_dist>0.6</fade_dist>
+            </blend>
+
+            <blend>
+              <min_height>0.4</min_height>
+              <fade_dist>0.8</fade_dist>
+            </blend>
+
+          </heightmap>
+        </geometry>
+      </visual>
+
+    </link>
+  </model>
+</sdf>

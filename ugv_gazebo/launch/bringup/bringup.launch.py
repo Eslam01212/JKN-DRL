@@ -27,7 +27,7 @@ def generate_launch_description():
     pkg_gazebo_ros = get_package_share_directory('gazebo_ros')
 
     ekf_yaml = os.path.join(pkg_share, 'config', 'ekf.yaml')
-    world = os.path.join(pkg_share, 'worlds_kn', 'ugv_world.world')
+    world = os.path.join(pkg_share, 'worlds2', 'ugv_world.world')
     urdf = os.path.join(pkg_share, 'urdf', 'my_ugv_rover.urdf')
 
     sdf1 = os.path.join(pkg_share, 'models', 'ugv_rover', 'my_model.sdf')
@@ -93,11 +93,11 @@ def generate_launch_description():
 
             DeclareLaunchArgument('ugv1_x', default_value='0.0'),
             DeclareLaunchArgument('ugv1_y', default_value='0.0'),
-            DeclareLaunchArgument('ugv1_z', default_value='0.12'),
+            DeclareLaunchArgument('ugv1_z', default_value='0.0'),
 
             DeclareLaunchArgument('ugv1_roll', default_value='0.0'),
             DeclareLaunchArgument('ugv1_pitch', default_value='0.0'),
-            DeclareLaunchArgument('ugv1_yaw', default_value='0'),
+            DeclareLaunchArgument('ugv1_yaw', default_value='0.0'),
 
             # Nodes / includes
             gzserver,

@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env_short_trape">
+    <static>true</static>
+
+    <model name="trap_east">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+
+      <link name="base">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>1.2 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-0.8 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>0.8 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.3 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    
+
+  </model>
+</sdf>

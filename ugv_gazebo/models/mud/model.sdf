@@ -1,0 +1,73 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="mud_patch">
+    <static>true</static>
+
+    <!-- Put this patch so its TOP is roughly at z=0.
+         Half height is 0.015, so we lift link by 0.015. -->
+    <link name="mud_link">
+      <pose>0 0 0.015 0 0 0</pose>
+
+      <!-- what you SEE -->
+      <visual name="mud_visual">
+        <geometry>
+          <!-- ~30cm x 30cm puddle, 3cm deep -->
+          <box>
+            <size>0.4 0.4 0.03</size>
+          </box>
+        </geometry>
+        <material>
+          <!-- darker, wet-looking brown -->
+          <ambient>0.15 0.07 0.02 1</ambient>
+          <diffuse>0.2 0.1 0.03 1</diffuse>
+          <specular>0.02 0.02 0.02 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <!-- what PHYSICS uses -->
+      <collision name="mud_collision">
+        <geometry>
+          <box>
+            <size>0.4 0.4 0.03</size>
+          </box>
+        </geometry>
+
+        <surface>
+          <!-- Friction block: make wheels slip -->
+          <friction>
+            <ode>
+              <!-- Low tangential friction so wheels lose traction -->
+              <mu>0.05</mu>
+              <mu2>0.05</mu2>
+
+              <!-- Allow lateral/longitudinal slip instead of gripping -->
+              <slip1>2.0</slip1>
+              <slip2>2.0</slip2>
+            </ode>
+          </friction>
+
+          <!-- Soft contact so wheels "sink" slightly and movement feels resistant -->
+          <contact>
+            <ode>
+              <!-- soft_cfm > 0 makes the contact squishy/compliant
+                   so the wheel can press into it -->
+              <soft_cfm>0.01</soft_cfm>
+
+              <!-- soft_erp controls how strongly it pushes back.
+                   Lower than normal -> feels mushy -->
+              <soft_erp>0.2</soft_erp>
+            </ode>
+          </contact>
+
+          <!-- No bounce -->
+          <bounce>
+            <restitution_coefficient>0.0</restitution_coefficient>
+            <threshold>1000000.0</threshold>
+          </bounce>
+        </surface>
+      </collision>
+
+    </link>
+  </model>
+</sdf>

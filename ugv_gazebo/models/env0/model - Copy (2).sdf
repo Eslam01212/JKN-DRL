@@ -1,0 +1,235 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env0">
+    <static>true</static>
+
+    <!-- cube size: 0.5 x 0.5 x 0.5, centered at z=0.25 -->
+    <!-- obstacle poses extracted from the provided map image (replicated layout) -->
+
+    <link name="obs_01"><pose>-7.17 8.56 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_02"><pose>-5.00 8.22 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_03"><pose>-3.35 8.39 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_04"><pose>-1.91 7.96 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_05"><pose>0.76 9.07 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_06"><pose>-6.56 7.73 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_07"><pose>-0.29 6.05 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_08"><pose>5.14 6.69 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_09"><pose>7.0 7.10 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_10"><pose>-8.53 6.08 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_11"><pose>2.15 4.09 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_12"><pose>6.45 5.14 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_13"><pose>-1.99 4.66 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_14"><pose>8.07 2.13 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_15"><pose>4.86 2.39 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_16"><pose>-6.56 2.67 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_17"><pose>6.67 0.33 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_18"><pose>3.77 0.20 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_19"><pose>0.49 1.04 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_20"><pose>-2.96 0.52 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_21"><pose>-4.02 1.23 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_22"><pose>8.86 -0.41 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_23"><pose>-5.52 -0.53 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_24"><pose>-8.91 -0.17 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_25"><pose>2.70 -1.46 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_26"><pose>7.86 -1.29 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_27"><pose>-2.13 -2.05 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_28"><pose>0.49 -2.19 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_29"><pose>6.15 -2.85 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_30"><pose>-8.93 -2.93 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_31"><pose>8.30 -3.27 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_32"><pose>8.12 -4.20 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_33"><pose>6.67 -4.46 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_34"><pose>-2.74 -4.29 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_35"><pose>-5.24 -4.61 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_36"><pose>-2.42 -5.75 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_37"><pose>-6.56 -5.67 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_38"><pose>4.09 -5.80 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_39"><pose>1.26 -6.06 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_40"><pose>5.14 -6.77 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_41"><pose>1.39 -7.76 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_42"><pose>-3.56 -7.76 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_43"><pose>-6.73 -8.25 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_44"><pose>5.88 -8.50 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_45"><pose>-0.98 -8.71 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+  </model>
+</sdf>

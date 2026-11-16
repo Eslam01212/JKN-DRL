@@ -1,0 +1,140 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env0">
+    <static>true</static>
+
+    <!-- cube size -->
+    <!-- each cube centered at z=0.25 so height = 0.5 -->
+    <!-- positions are within ~[-9.5, 9.5] and avoid center square [-1,1]x[-1,1] -->
+
+
+    <link name="obs_04"><pose>-3.9  3.2 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+<!--
+    <link name="obs_05"><pose>-4.1 -6.0 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+-->
+
+    <link name="obs_07"><pose>-2.9 -2.8 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_08"><pose>-1.9  5.1 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_10"><pose> 2.8  4.4 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_11"><pose> 3.9 -3.6 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_12"><pose> 4.7  1.9 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+ 
+<!--
+    <link name="obs_14"><pose> 6.6  3.8 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+-->
+
+    <link name="obs_18"><pose> 0.0  3.4 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_19"><pose>-0.7 -4.2 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
+    <link name="obs_20"><pose> 2.1  0.7 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+    
+    <link name="obs_01"><pose>-8.0  5.5 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_02"><pose>-6.5 -8.5 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_03"><pose>-7.2 -1.8 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_06"><pose>-3.3  8.2 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_09"><pose> 1.6 -7.1 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_13"><pose> 5.5 -8.0 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_15"><pose> 6.4 -1.9 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_16"><pose> 6.3  8.9 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+
+    <link name="obs_17"><pose> 9.0 -4.7 0.25 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.5 0.5 0.5</size></box></geometry></visual>
+    </link>
+ -->  
+
+
+  </model>
+</sdf>

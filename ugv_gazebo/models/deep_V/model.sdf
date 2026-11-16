@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="deep_U">
+    <static>true</static>
+
+
+<!-- 
+    <link name="base">
+      <pose>6 0 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>6 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>6 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+-->
+
+    <link name="top1">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>0 4 0.5 0 0 -.55</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>15 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>15 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <link name="top2">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>0 -4 0.5 0 0 .55</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>15 .5 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>15 .5 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+
+
+  </model>
+</sdf>

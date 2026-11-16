@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="negative">
+    <static>true</static>
+    <link name="terrain_link">
+      <!-- One visual mesh only. Different hole colors come from the OBJ/MTL materials. -->
+      <visual name="terrain_visual">
+        <geometry>
+          <mesh>
+            <uri>model://negative/meshes/negative_visual.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+
+      <!-- Simplified collision mesh: much lighter than the original high-density mesh. -->
+      <collision name="terrain_collision">
+        <geometry>
+          <mesh>
+            <uri>model://negative/meshes/negative_collision.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.95</mu>
+              <mu2>0.95</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e6</kp>
+              <kd>1e3</kd>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+    </link>
+  </model>
+</sdf>

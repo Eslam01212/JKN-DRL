@@ -1,0 +1,484 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env0">
+    <static>true</static>
+
+    <!-- cube size: 0.408 x 0.408 x 0.408, centered at z=0.25 -->
+
+    <link name="obs_01">
+      <pose>1.87 8.65 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_02">
+      <pose>-6.86 8.52 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_03">
+      <pose>-1.51 8.39 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_04">
+      <pose>7.72 6.99 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_05">
+      <pose>-8.84 6.11 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_06">
+      <pose>-0.91 5.29 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_07">
+      <pose>5.42 4.31 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_08">
+      <pose>-6.16 3.99 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_09">
+      <pose>-2.96 1.80 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_10">
+      <pose>4.95 1.90 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_11">
+      <pose>8.64 1.27 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_12">
+      <pose>-8.27 1.15 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_13">
+      <pose>1.69 0.40 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_14">
+      <pose>4.69 -1.14 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_15">
+      <pose>-3.80 -1.32 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_16">
+      <pose>-7.95 -1.36 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_17">
+      <pose>-0.4083 -1.51 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_18">
+      <pose>8.28 -2.06 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_19">
+      <pose>-0.33 -5.11 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_20">
+      <pose>2.50 -5.45 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_21">
+      <pose>-2.76 -6.59 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_23">
+      <pose>-7.58 -7.86 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_24">
+      <pose>1.43 -8.41 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_25">
+      <pose>7.42 -8.81 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="obs_26">
+      <pose>-4.56 -9.26 0.25 0 0 0</pose>
+      <collision name="c">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.408 0.408 0.501</size></box>
+        </geometry>
+        <material>
+    <ambient>0.30 0.22 0.12 1</ambient>
+    <diffuse>0.42 0.30 0.18 1</diffuse>
+    <specular>0.03 0.03 0.03 1</specular>
+        </material>
+      </visual>
+    </link>
+
+  </model>
+</sdf>

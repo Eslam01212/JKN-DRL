@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="walls_40x40">
+    <static>true</static>
+
+    <!-- North wall (y = +10) -->
+    <link name="north">
+      <!-- center at z = 0.5 so height = 1.0 -->
+      <pose>0 10.0 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <!-- length x, thickness y, height z -->
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <!-- South wall (y = -10) -->
+    <link name="south">
+      <pose>0 -10.0 0.5 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <!-- East wall (x = +10) -->
+    <link name="east">
+      <pose>10.0 0 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+    <!-- West wall (x = -10) -->
+    <link name="west">
+      <pose>-10.0 0 0.5 0 0 1.5708</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>20 0.05 1</size>
+          </box>
+        </geometry>
+      </visual>
+    </link>
+
+
+
+  </model>
+
+</sdf>

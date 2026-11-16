@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env_ch2">
+    <static>true</static>
+
+    <!-- Four trapezoid-shaped obstacle groups placed 2 m away from the origin
+         and oriented to face the robot assumed at (0,0). -->
+
+    <!-- +X side (east) -> face toward -X -->
+    <model name="trap_east">
+      <static>true</static>
+      <pose>0 0 0 0 0 1.57</pose>
+
+      <link name="base">
+        <pose>0 0 .152 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>2.301 0.3 .31</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>2.301 0.3 .31</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-1.01 0.5 .152 0 0 1.57</pose>
+        <collision name="collision">
+          <geometry><box><size>0.801 0.3 .31</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.801 0.3 .31</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="left">
+        <pose>1.01 0.5 .152 0 0 1.57</pose>
+        <collision name="collision">
+          <geometry><box><size>0.801 0.3 .31</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.801 0.3 .31</size></box></geometry>
+        </visual>
+      </link>
+
+    </model>
+
+    
+  </model>
+</sdf>

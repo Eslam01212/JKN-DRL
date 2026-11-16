@@ -1,0 +1,13 @@
+material Harsh/Terrain
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture soil.png
+      }
+    }
+  }
+}

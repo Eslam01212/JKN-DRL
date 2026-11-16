@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="negative">
+    <static>true</static>
+    <link name="terrain_link">
+<visual name="terrain_visual">
+  <geometry>
+    <mesh>
+      <uri>model://negative/meshes/negative_terrain.obj</uri>
+      <scale>1 1 1</scale>
+    </mesh>
+  </geometry>
+  <material>
+    <script>
+      <uri>model://negative/materials/scripts</uri>
+      <uri>model://negative/materials/textures</uri>
+      <name>Harsh/Terrain</name>
+    </script>
+  </material>
+    <cast_shadows>false</cast_shadows>
+
+</visual>
+
+      <collision name="terrain_collision">
+        <geometry>
+          <mesh>
+            <uri>model://negative/meshes/negative_terrain.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+		  <!--
+	      <surface>
+                <friction>
+                  <ode>
+                    <mu>0.99</mu>
+                    <mu2>0.99</mu2>
+                    <slip1>0.01</slip1>
+                    <slip2>0.01</slip2>
+                  </ode>
+                </friction>
+          <contact>
+              <ode>
+                <kp>1e7</kp>
+                <kd>1e4</kd>
+              </ode>
+            </contact>
+          </surface>
+	  -->
+      </collision>
+    </link>
+  </model>
+</sdf>

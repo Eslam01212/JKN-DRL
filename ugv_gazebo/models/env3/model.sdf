@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="env3">
+    <static>true</static>
+<!--
+
+    <link name="lefttop1">
+      <pose>7 5 0.5 0 0 -0.7853</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+
+    <link name="righttop1">
+      <pose>-7 5 0.5 0 0 0.7853</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+
+    <link name="leftbottom1">
+      <pose>7 -5 0.5 0 0 0.7853</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+
+    <link name="rightbottom1">
+      <pose>-7 -5 0.5 0 0 -0.7853</pose>
+      <collision name="collision">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>2.5 .5 1</size></box></geometry>
+      </visual>
+    </link>
+
+-->
+
+
+    <!-- +X +Y corner -->
+    <model name="trap_lefttop1">
+      <static>true</static>
+      <!-- yaw = atan2(-5, -7) = -2.46685 -->
+      <pose>5.88 5.99 0 0 0 2.35619</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision"><geometry><box><size>4.44 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>4.44 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-2.22 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="left">
+        <pose>2.22 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- -X +Y corner -->
+    <model name="trap_righttop1">
+      <static>true</static>
+      <!-- yaw = atan2(-5, +7) = -0.674741 -->
+      <pose>-5.88 5.99 0 0 0 -2.35619</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision"><geometry><box><size>4.44 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>4.44 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-2.22 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="left">
+        <pose>2.22 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- +X -Y corner -->
+    <model name="trap_leftbottom1">
+      <static>true</static>
+      <!-- yaw = atan2(+5, -7) = 2.46685 -->
+      <pose>5.88 -5.99 0 0 0 0.7853</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision"><geometry><box><size>4.44 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>4.44 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-2.22 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="left">
+        <pose>2.22 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- -X -Y corner -->
+    <model name="trap_rightbottom1">
+      <static>true</static>
+      <!-- yaw = atan2(+5, +7) = 0.674741 -->
+      <pose>-5.88 -5.99 0 0 0 -0.7853</pose>
+
+      <link name="nase">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision"><geometry><box><size>4.44 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>4.44 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="rigth">
+        <pose>-2.22 0.2 0.5 0 0 2.35619</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+
+      <link name="left">
+        <pose>2.22 0.2 0.5 0 0 0.7853</pose>
+        <collision name="collision"><geometry><box><size>0.8 0.3 1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.8 0.3 1</size></box></geometry></visual>
+      </link>
+    </model>
+  </model>
+</sdf>
+

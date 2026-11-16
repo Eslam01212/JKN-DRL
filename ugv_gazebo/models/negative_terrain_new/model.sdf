@@ -1,0 +1,10 @@
+<?xml version='1.0'?>
+<sdf version='1.6'>
+  <model name='negative_terrain_new'>
+    <static>true</static>
+    <link name='terrain'>
+      <visual name='visual'><geometry><mesh><uri>model://negative_terrain_new/meshes/negative_visual.obj</uri></mesh></geometry></visual>
+      <collision name='collision'><geometry><mesh><uri>model://negative_terrain_new/meshes/negative_collision.obj</uri></mesh></geometry></collision>
+    </link>
+  </model>
+</sdf>
