@@ -1,0 +1,7 @@
+Target,Model,Heldout_R2
+clean_lidar_min,PPO-T*,0.8145588636398315
+clean_lidar_min,JKN-DRL,0.8064240217208862
+clean_lidar_min,PPO-S,0.6042022705078125
+clean_depth_std,PPO-T*,0.801177978515625
+clean_depth_std,JKN-DRL,0.6700671911239624
+clean_depth_std,PPO-S,0.4531513452529907

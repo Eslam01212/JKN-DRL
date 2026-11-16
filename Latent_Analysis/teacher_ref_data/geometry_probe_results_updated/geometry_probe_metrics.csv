@@ -1,0 +1,7 @@
+model,clean_target,R2_higher_better,MAE_lower_better,train_rows,test_rows
+PPO-T* (clean),lidar_min,0.8122,0.1791,21184,6053
+PPO-T* (clean),depth_std,0.7977,0.0339,21184,6053
+JKN-DRL (corrupt),lidar_min,0.8057,0.1806,21184,6053
+JKN-DRL (corrupt),depth_std,0.6644,0.0409,21184,6053
+PPO-S (corrupt),lidar_min,0.6015,0.2683,21184,6053
+PPO-S (corrupt),depth_std,0.4509,0.0579,21184,6053
