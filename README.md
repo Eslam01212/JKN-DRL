@@ -75,60 +75,95 @@ The policy outputs two normalized actions:
 ```text
 .
 ├── README.md
-├── ugv_gazebo/
-│   ├── launch/                     # ROS 2 launch files
-│   ├── models/                     # Robot and terrain models
-│   ├── worlds_kn/                  # Gazebo worlds
-│   ├── urdf/                       # Robot descriptions
-│   ├── config/                     # EKF configuration
-│   ├── meshes/                     # Robot and terrain meshes
-│   ├── CMakeLists.txt
-│   └── package.xml
 │
-├── Simulation experiments/
-│   ├── supervised/                 # Main JKN-DRL pipeline
-│   │   ├── ppo_teacher_supervised.py
-│   │   ├── make_supervised_latent_dataset.py
-│   │   ├── train_student_supervised.py
-│   │   ├── swap_supervised_student_heads.py
-│   │   ├── ppo_finetune_swapped_student.py
-│   │   ├── nets_teacher.py
-│   │   ├── nets_student2.py
-│   │   ├── env_core.py
-│   │   ├── env_teacher.py
-│   │   ├── env_utils.py
-│   │   └── models/
-│   │
-│   ├── student_only/               # PPO-S ablation
-│   │   └── ppo_student_corruption.py
-│   │
-│   ├── rlkn/                       # RLKN action-distillation baseline
-│   │   ├── ppo_teacher_supervised.py
-│   │   ├── make_supervised_action_dataset.py
-│   │   ├── imitate.py
-│   │   └── bc_action_student.pt
-│   │
-│   ├── tree/                       # MSVIPER decision-tree baseline
-│   │   ├── make_supervised_action_dataset.py
-│   │   ├── imitate.py
-│   │   ├── tree.py
-│   │   └── msviper_tree.pkl
-│   │
-│   └── test/                       # Common evaluation scripts
-│       ├── eval.py
-│       ├── eval_dwa.py
-│       ├── eval_dwa_fast.py
-│       ├── eval_goals_100.npy
-│       └── results.txt
+├── JKN/                               # Proposed JKN-DRL
+│   ├── env_core.py
+│   ├── env_teacher.py
+│   ├── env_utils.py
+│   ├── nets_teacher.py
+│   ├── nets_student2.py
+│   ├── ppo_teacher_supervised.py
+│   ├── make_supervised_latent_dataset.py
+│   ├── train_student_supervised.py
+│   ├── swap_supervised_student_heads.py
+│   ├── ppo_finetune_swapped_student.py
+│   ├── plot_teacher_seeds.py
+│   ├── ZMAIN_supervised_distillation.py
+│   ├── gz.sh
+│   └── models/
+│       ├── seed_12/
+│       │   ├── PPO_teacher_best.zip
+│       │   ├── PPO_student_best.zip
+│       │   └── loss_ablation/
+│       │       ├── fused/
+│       │       │   └── PPO_student_best.zip
+│       │       ├── modality/
+│       │       │   └── PPO_student_best.zip
+│       │       └── both/
+│       │           └── PPO_student_best.zip
+│       ├── seed_42/
+│       │   ├── PPO_teacher_best.zip
+│       │   └── PPO_student_best.zip
+│       └── seed_123/
+│           ├── PPO_teacher_best.zip
+│           └── PPO_student_best.zip
 │
-├── Latent_Analysis/
+├── PL_KD/                             # Policy-level distillation
+│   └── models/
+│       └── seed_{12,42,123}/
+│           └── teacher_arch/
+│               └── PPO_action_student_bc.zip
+│
+├── CTS/                               # Concurrent feature distillation
+│   └── models/
+│       └── seed_{12,42,123}/
+│           └── PPO_student_best.zip
+│
+├── RLKN/                              # Action-distillation baseline
+│   └── models/
+│       └── seed_{12,42,123}/
+│           └── PPO_action_student_bc.zip
+│
+├── MSVIPER/                           # Decision-tree baseline
+│   └── models/
+│       └── seed_{12,42,123}/
+│           └── msviper_tree.pkl
+│
+├── student_only_corrupt/              # PPO-S
+│   └── PPO_student_only/
+│       └── seed_{12,42,123}/
+│           └── PPO_student_best.zip
+│
+├── teacher_only_corrupt/              # PPO-T
+│   └── PPO_teacher_corruption/
+│       └── seed_{12,42,123}/
+│           └── PPO_teacher_best.zip
+│
+├── test/                              # Simulation evaluation
+│   ├── eval.py
+│   ├── goals_100.npy
+│   ├── per_seed.csv
+│   └── eval_severity.py
+│
+├── Latent_Analysis/                   # Latent representation analysis
 │   ├── collect_teacher_ref_strict.py
 │   ├── sep.py
 │   ├── teacher_ref_data/
 │   └── separability_results_z/
 │
-└── real deployment/
+├── ugv_gazebo/                        # ROS 2 / Gazebo
+│   ├── launch/
+│   ├── models/
+│   ├── worlds_kn/
+│   ├── urdf/
+│   ├── config/
+│   ├── meshes/
+│   ├── CMakeLists.txt
+│   └── package.xml
+│
+└── real deployment/                   # Physical UGV deployment
     └── Real_JKN_DRL.py
+
 ```
 
 ### Important files
