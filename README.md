@@ -2,7 +2,7 @@
 
 # JKN-DRL: Learning to See Through Sensor Degradation for Autonomous Navigation
 
-> ROS 2, Gazebo, simulation, ablation, latent-analysis, and real-robot code for **Joint Knowledge Distillation-based Deep Reinforcement Learning (JKN-DRL)**.
+> ROS 2, Gazebo, simulation, baseline comparisons, ablation, latent-analysis, corruption-robustness, and real-robot code for **Joint Knowledge Distillation-based Deep Reinforcement Learning (JKN-DRL)**.
 
 [![ROS 2](https://img.shields.io/badge/ROS%202-Humble-blue)](https://docs.ros.org/en/humble/)
 [![Gazebo](https://img.shields.io/badge/Gazebo-Classic-orange)](https://classic.gazebosim.org/)
@@ -37,6 +37,8 @@ The manuscript PDF, author names, affiliations, and identifying information are 
 https://github.com/user-attachments/assets/8a90dd50-a66a-4cf1-b1f8-3b75ec2e9852
 
 Autonomous navigation becomes difficult when depth, LiDAR, or proprioceptive measurements are noisy, incomplete, blurred, shifted, or corrupted by lighting and environmental effects.
+
+Unlike privileged-learning methods requiring additional sensors or simulator-only states, JKN-DRL defines **privileged information by observation quality**: the teacher and student use the same sensing modalities, but the teacher receives clean observations while the student receives degraded observations.
 
 JKN-DRL uses two networks:
 
@@ -343,6 +345,8 @@ python eval.py
 
 It then runs the DWA scripts when their filenames are available.
 
+The revised experiments also compare **standard policy-level knowledge distillation (PL-KD)** and **concurrent teacher--student feature distillation (CTS)**. Their training and evaluation should use the same environments, sensing conditions, and termination criteria. The commands listed above describe the models supported by the documented `eval.py`; no unverified filenames for the additional baselines are assumed here.
+
 The model paths are defined at the top of:
 
 ```text
@@ -530,6 +534,18 @@ The supplied tree configuration uses:
 - minimum samples per leaf: `20`;
 - random seed: `42`.
 
+### Additional distillation baselines and loss ablations
+
+The revised comparison includes:
+
+- **PL-KD:** action-level distillation from a teacher trained on clean observations, without intermediate feature alignment.
+- **CTS:** concurrent teacher--student training with feature-level alignment, adapted for UGV navigation.
+- **JKN-fused:** student training with fused-latent distillation only.
+- **JKN-modal:** student training with modality-specific feature distillation only.
+- **JKN-DRL:** the proposed combined fused and modality-specific distillation.
+
+All DRL-based methods are evaluated using three independently trained policies. When reproducing these additional methods, use the corresponding experiment files and checkpoints in the repository; their execution commands are not specified in this README.
+
 ### DWA baselines
 
 ```bash
@@ -549,9 +565,9 @@ All methods should be evaluated using the same configuration:
 
 | Setting | Value |
 |---|---:|
-| Evaluation goals | `100` fixed feasible goals |
-| Goal file | `eval_goals_100.npy` |
-| Random seed | `42` |
+| Evaluation episodes | `100` randomized episodes per trained policy |
+| Reference goal file | `eval_goals_100.npy` (where used) |
+| Independent DRL training seeds | `12`, `42`, `123` |
 | Policy mode | Deterministic |
 | Maximum episode length | `1,000` steps |
 | Corrupted sensing | Enabled |
@@ -566,7 +582,9 @@ The evaluator reports:
 - **MF:** learned-model memory footprint;
 - **IT:** mean policy inference time per control step.
 
-For a fair comparison, use the same Gazebo world, goal file, episode seeds, termination rules, and hardware for every method.
+For a fair comparison, use the same Gazebo world, start--goal conditions, evaluation seeds, termination rules, and hardware for every method. Report mean $\pm$ standard deviation across the three independently trained DRL policies. DWA does not require training; its variability is calculated across three evaluation runs.
+
+For the additional corruption-severity experiment, evaluate the three trained JKN-DRL policies **without retraining** at 11 fixed scaling factors $\kappa=0.5,0.6,\ldots,1.5$. At each severity level, sample a new corruption profile at the beginning of every evaluation episode and scale its parameters by $\kappa$.
 
 ---
 
@@ -604,6 +622,17 @@ separability_results_z/fig_tse.png
 ![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_pca.png)
 ![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_sil.png)
 ![Latent-representation analysis results](Latent_Analysis/separability_results_z/fig_tse.png)
+
+### Additional representation and robustness analyses
+
+The revised study also evaluates whether fused latent features preserve information from privileged clean observations:
+
+- **Paired teacher--student similarity:** linear CKA compares the privileged teacher (PPO-T*) with JKN-DRL and PPO-S. In open/hills conditions, CKA is **0.993/0.923** for JKN-DRL and **0.978/0.682** for PPO-S. Direct teacher--JKN-DRL feature alignment gives cosine similarity **0.998/0.986** and NRMSE **0.060/0.171**. Direct coordinate-wise comparisons are not reported for PPO-S because its features were not explicitly aligned.
+- **Clean geometric linear probes:** identical linear regressors predict clean minimum LiDAR range and depth standard deviation from frozen 64-dimensional latent features. For these quantities, $R^2$ is **0.806/0.664** for JKN-DRL, **0.602/0.451** for PPO-S, and **0.812/0.798** for PPO-T*. The JKN-DRL probes reduce MAE relative to PPO-S by approximately **33%/29%**.
+- **Distillation-loss ablations:** fused-only and modality-only student training are compared with the proposed combined distillation across three environments.
+- **Corruption-severity robustness:** 11 nominal-profile scaling factors from $\kappa=0.5$ to $1.5$, evaluated on three trained policies without retraining.
+
+The procedures and results are described here without assuming additional script filenames not verified from the repository listing.
 
 ### Collect new latent data
 
@@ -722,7 +751,7 @@ The node should publish zero velocity after goal completion, unsafe proximity, e
 | LiDAR beams | `180` |
 | Wheel radius | `0.04 m` |
 | Wheel separation | `0.22 m` |
-| Progress coefficient `αp` | `10.0` |
+| Progress coefficient `αp` | `1.50` |
 | Inclination coefficient `αi` | `0.10` |
 | Heading coefficient `αh` | `0.10` |
 | Clearance coefficient `αc` | `0.10` |
@@ -754,65 +783,58 @@ The node should publish zero velocity after goal completion, unsafe proximity, e
 | Distillation weight decay | `1e-4` |
 | Head fine-tuning steps | `100,000` |
 | Head fine-tuning learning rate | `1e-4` |
+| Corruption scaling factor $\kappa$ (training) | Uniformly sampled from `[0.5, 1.5]` per episode |
 
 ### Sensor-corruption ranges
 
-One multimodal corruption profile is sampled at the beginning of each episode and held fixed during that episode.
+The revised corruption model uses **nominal settings informed by measurements from the physical rover**, rather than the former manually designed ranges. A multimodal corruption profile is sampled at the beginning of each episode and held fixed during that episode. During training, its parameters are scaled by $\kappa$ sampled from `[0.5, 1.5]`. Noise SDs below are normalized to policy inputs unless stated otherwise; corrupted inputs are clipped to `[-1, 1]`.
 
-#### Depth
-
-| Corruption | Range or choices |
-|---|---|
-| Pixel dropout | `[0.15, 0.45]` |
-| Gaussian noise standard deviation | `[0.05, 0.20]` |
-| Scale | `[0.70, 1.30]` |
-| Bias | `[-0.18, 0.18]` |
-| Speckle standard deviation | `[0.10, 0.45]` |
-| Blur kernel | `{0, 7, 9, 11, 13, 15, 17, 19, 21}` |
-| Quantization step | `{0, 1/8, 1/4, 1/2, 1}` |
-| Row dropout | `[0.08, 0.35]` |
-| Column dropout | `[0.05, 0.25]` |
-| Saturation/dropout | `[0.06, 0.25]` |
-| Shift fraction | `[0.02, 0.15]` |
-| Gamma | `[0.30, 3.00]` |
-| Second-blur probability | `[0.40, 0.90]` |
-| Rectangular occlusions | `{1, 2, 3, 4, 5}` |
-| Occlusion height and width fractions | `[0.05, 0.35]` |
-
-#### LiDAR and proprioception
-
-| Modality | Corruption | Range |
+| Modality | Nominal corruption parameter | Range or value |
 |---|---|---|
-| LiDAR | Range-noise standard deviation | `[0.03, 0.15]` |
-| LiDAR | Beam dropout | `[0.10, 0.40]` |
-| LiDAR | Outlier probability | `[0.05, 0.18]` |
-| LiDAR | Bias | `[-0.15, 0.15]` |
-| Proprioception | Additive-noise standard deviation | `[0.00, 0.025]` |
-| Proprioception | Bias | `[-0.02, 0.02]` |
+| Depth | Gaussian noise SD | `0.00320` |
+| Depth | Outlier probability | `[0.00067, 0.42393]` |
+| Depth | Connected dropout regions | `3–12` regions/frame |
+| Depth | Connected dropout region density | `[0.00010, 0.04229]` |
+| LiDAR | Gaussian noise SD | `0.00102` |
+| LiDAR | Outlier probability | `[0.07898, 0.64611]` |
+| LiDAR | Beam dropout probability | `[0.00200, 0.02238]` |
+| IMU | Roll Gaussian noise SD | `0.00321` |
+| IMU | Pitch Gaussian noise SD | `0.00285` |
+| IMU | Yaw Gaussian noise SD | `0.00425` |
+| Odometry | Linear velocity noise SD | `0.06753` |
+| Odometry | Angular velocity noise SD | `0.34494` |
+| GPS | Position noise SD (externally calibrated) | `0.20 m` per axis |
+
+These values describe the nominal corruption model, not a guarantee that every deployment condition is covered.
 
 ---
 
 ## Reference results
 
-The following values are the target results stored in `Simulation experiments/test/results.txt` for the three unseen simulation environments.
+The revised manuscript reports mean $\pm$ standard deviation over **three independently trained policies** for DRL methods in three unseen simulation environments. These values supersede earlier results in this README; previously generated local files such as `Simulation experiments/test/results.txt` may still contain older runs.
 
-| Environment | Best non-JKN result | JKN-DRL success rate | JKN-DRL tilt | JKN-DRL memory | JKN-DRL inference |
+| Environment | Second-best baseline SR | JKN-DRL SR | JKN-DRL TM | JKN-DRL MF | JKN-DRL IT |
 |---|---:|---:|---:|---:|---:|
-| `Env1_mid` | 75% | **82%** | 2.676° | 0.137 MB | 0.511 ms |
-| `Env2_thin` | 46% | **66%** | 0.320° | 0.137 MB | 0.651 ms |
-| `env_uneven` | 42% | **53%** | 10.741° | 0.137 MB | 0.516 ms |
+| (a) `Env1_mid` | RLKN: 65.67% | **74.00 ± 6.08%** | 2.05 ± 0.17° | 0.137 MiB | 1.02 ± 0.02 ms |
+| (b) `Env2_thin` | RLKN: 43.33% | **53.00 ± 9.85%** | 0.21 ± 0.08° | 0.137 MiB | 0.97 ± 0.00 ms |
+| (c) `env_uneven` | MSVIPER: 58.33% | **64.33 ± 4.16%** | 5.06 ± 0.88° | 0.137 MiB | 1.05 ± 0.00 ms |
 
-Real-robot experiments reported:
+JKN-DRL improves SR over the second-best baseline by **8.33**, **9.67**, and **6.00** percentage points across environments (a)–(c), respectively.
 
-| Condition | Successful trials | Total trials | Success rate |
-|---|---:|---:|---:|
-| Dusty daytime | 18 | 20 | 90% |
-| Artificial-illumination nighttime | 16 | 20 | 80% |
-| Overall | 34 | 40 | **85%** |
+### Real-robot comparison
 
-The reported real-platform average inference time is `12.45 ms` per control step.
+The revised physical evaluation comprises **40 trials**: 20 daytime and 20 synthetic-illumination nighttime trials. Overall SR is rounded to a whole percentage point.
 
-Exact timing can vary with hardware, operating-system load, PyTorch build, and measurement boundaries.
+| Policy | SR | TM | MF | IT | Control-loop latency | Energy per step |
+|---|---:|---:|---:|---:|---:|---:|
+| PPO-S | 68% | 11.262° | 0.137 MiB | 13.655 ms | 20.835 ms | 0.507 J |
+| PL-KD | 73% | 11.462° | 0.353 MiB | 23.918 ms | 33.380 ms | 0.623 J |
+| CTS | 75% | 12.876° | 0.234 MiB | 22.894 ms | 30.330 ms | 0.618 J |
+| **JKN-DRL** | **88%** | **11.175°** | **0.137 MiB** | **13.646 ms** | **20.437 ms** | **0.506 J** |
+
+JKN-DRL improves real-robot SR over PPO-S, PL-KD, and CTS by **20**, **15**, and **13** percentage points, respectively. The real-platform IT values reflect the Jetson Orin and are not directly comparable with simulation IT measured on a different computer.
+
+Exact timing can vary with hardware, operating-system load, PyTorch build, and measurement boundaries. These physical results cover the tested daytime and synthetic-illumination nighttime conditions; other conditions such as fog or reflective terrain were not established.
 
 ---
 
